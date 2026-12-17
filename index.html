@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad — Nueva pestaña (sin buscador)</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    body { max-width: 760px; margin: 48px auto; padding: 0 22px; color: #202124; line-height: 1.65; }
+    h1 { font-size: 1.9rem; line-height: 1.2; }
+    h2 { margin-top: 2rem; font-size: 1.2rem; }
+    p, li { font-size: 1rem; }
+    .date { color: #5f6368; }
+    a { color: #1967d2; }
+  </style>
+</head>
+<body>
+  <h1>Política de privacidad — Nueva pestaña (sin buscador)</h1>
+  <p class="date"><strong>Fecha de entrada en vigor: 17 de diciembre de 2026</strong></p>
+  <p>«Nueva pestaña (sin buscador)» sustituye la página de nueva pestaña del navegador por una cuadrícula de accesos directos. La extensión no dispone de servidor propio, no incorpora analítica ni publicidad y no transmite al desarrollador los datos que utiliza.</p>
+
+  <h2>Datos a los que accede la extensión</h2>
+  <ul>
+    <li><strong>Sitios más visitados:</strong> la primera vez que se abre la nueva pestaña y todavía no hay accesos directos guardados, la extensión consulta la API <code>topSites</code> de Chrome para obtener los títulos y las direcciones de los sitios más visitados y utilizarlos como accesos directos iniciales. Esta consulta se realiza para inicializar la cuadrícula; no se envía al desarrollador.</li>
+    <li><strong>Accesos directos:</strong> los títulos y las direcciones que se muestran o que el usuario añade, modifica o elimina se guardan en el almacenamiento local de la extensión (<code>chrome.storage.local</code>) del navegador.</li>
+    <li><strong>Favicons:</strong> para mostrar los iconos de los sitios, la extensión utiliza el servicio interno de favicons de Chrome (<code>/_favicon/</code>). No utiliza un servicio externo de búsqueda de favicons ni envía la lista de accesos directos a un servidor del desarrollador.</li>
+  </ul>
+
+  <h2>Recursos externos</h2>
+  <p>La imagen del logotipo de Google que aparece en la página se carga desde los servidores públicos de Google. Al solicitar esa imagen, el navegador se conecta a Google y puede comunicar los datos técnicos habituales de una solicitud web, como la dirección IP. La extensión no añade a esa solicitud los títulos ni las direcciones de los accesos directos.</p>
+
+  <h2>Uso y comunicación de datos</h2>
+  <ul>
+    <li>Los sitios más visitados se utilizan únicamente para inicializar los accesos directos.</li>
+    <li>Los accesos directos se guardan localmente en el navegador.</li>
+    <li>La extensión no vende, comparte ni transmite al desarrollador el historial, los accesos directos ni otros datos del usuario.</li>
+    <li>La extensión no utiliza analítica, seguimiento, publicidad ni perfiles de usuario.</li>
+    <li>La extensión no ejecuta código remoto ni tiene un servidor propio.</li>
+  </ul>
+
+  <h2>Contacto</h2>
+  <p>Para consultas sobre esta política de privacidad: <a href="mailto:imlyc.mail@gmail.com">imlyc.mail@gmail.com</a></p>
+</body>
+</html>
